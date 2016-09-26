@@ -59,7 +59,7 @@ $ make
 
 ```sh
 
-# cd deps/jemalloc-3.3.1
+$ cd deps/jemalloc-3.3.1
 $ autoreconf --force --install
 $ ./configure
 $ make
